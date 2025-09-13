@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday, Sayang! 💚</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Modal Foto Fullscreen -->
+<div id="photo-modal" class="modal">
+  <span class="close" onclick="closeModal()">&times;</span>
+  <img class="modal-content" id="modal-img">
+  <div id="caption"></div>
+</div>
+
+  <!-- Progress Bar -->
+  <div class="progress-container">
+    <div class="progress-bar" id="progress-bar"></div>
+  </div>
+
+  <div class="container">
+    <!-- Pertanyaan -->
+    <div id="question-container">
+      <div id="question-counter">1 / 4</div>
+      <h2 id="question">ALLOOO, i have something for u 🎉, are u ready? </h2>
+      <div class="options" id="options">
+        <button onclick="nextQuestion(0)">ready ege</button>
+        <button onclick="nextQuestion(1)">siappp bgttsssss</button>
+      </div>
+    </div>
+
+    <!-- Halaman Ucapan -->
+    <div id="birthday-message" class="hidden">
+      <h1>🎉 Selamat Ulang Tahun, Sayang! 💚</h1>
+      
+      <div class="love-letter">
+        <p><strong>Untuk Imell,</strong></p>
+        <p>Sayang, selamat ulang tahun ya. Aku harap kamu selalu sehat, selalu bahagia, dan selalu punya alasan untuk tersenyum, sekecil apa pun itu. Aku ingin hari-hari yang datang membawakanmu ketenangan dan kebahagiaan baru, dan aku ingin tetap ada di sisimu untuk menikmati setiap cerita yang kita jalani bersama</p>
+        <p>Semoga tahun ini kamu bisa semakin bahagia dengan hal-hal kecil yang kamu suka, dan semakin dekat dengan semua rencana yang kamu impikan.</p>
+        <p><em>From ur honey sweety pie,</em><br><strong>ChanChut ❤️</strong></p>
+      </div>
+
+      <!-- Memory Book -->
+      <div class="memory-book">
+        <div class="memory-page" onclick="showMemory(0)">
+          <span class="memory-emoji">📸</span>
+          <h3>First date</h3>
+          <img src="img/kenangan1.jpg" alt="First date" class="memory-photo" onclick="openModal(this)">
+          <p>Our first date, mencoba eskrim yang kata kamu enak</p>
+        </div>
+      
+        <div class="memory-page" onclick="showMemory(1)">
+          <span class="memory-emoji">💕</span>
+          <h3>Lucukkk</h3>
+          <img src="img/kenangan2.jpg" alt="LUCUU YAAAA KITA" class="memory-photo" onclick="openModal(this)">
+          <p>Menonton weapons n berfoto di photoism</p>
+        </div>
+      
+        <div class="memory-page" onclick="showMemory(2)">
+          <span class="memory-emoji">😱</span>
+          <h3>Moment of Truth</h3>
+          <img src="img/kenangan3.jpg" alt="DEG DEG" class="memory-photo" onclick="openModal(this)">
+          <p>Setelah pulang dari sini membuat tidak bisa tidur WKWKW</p>
+        </div>
+      
+        <div class="memory-page" onclick="showMemory(3)">
+          <span class="memory-emoji">😭</span>
+          <h3>Sebelum LDR 10000000KM</h3>
+          <img src="img/kenangan4.jpg" alt="UWAAAWWWW" class="memory-photo" onclick="openModal(this)">
+          <p>After mam yeye n ngopss</p>
+        </div>
+      </div>
+      
+
+      <!-- Interactive Buttons -->
+      <button class="heart-button" onclick="showLove()">Kirim Cinta 💌</button>
+      
+      <br><br>
+      <!-- <button class="heart-button" onclick="replay()">Mulai Lagi Dong 😍</button> -->
+    </div>
+  </div>
+
+  <!-- Canvas untuk efek -->
+  <canvas id="effects-canvas"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
